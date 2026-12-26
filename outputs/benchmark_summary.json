@@ -1,0 +1,52 @@
+[
+  {
+    "Scenario": "Clean",
+    "Front-End": "SuperPoint + LightGlue",
+    "Mean Inliers": 595.2,
+    "Lost Frames": 2,
+    "SE(3) APE RMSE (m)": 0.6055,
+    "Sim(3) APE RMSE (m)": 0.1014,
+    "Max Drift SE(3) (m)": 1.9283,
+    "Avg Latency (ms)": 83.1
+  },
+  {
+    "Scenario": "Low-Light (0.15x)",
+    "Front-End": "SuperPoint + LightGlue",
+    "Mean Inliers": 11.5,
+    "Lost Frames": 183,
+    "SE(3) APE RMSE (m)": 0.456,
+    "Sim(3) APE RMSE (m)": 0.1828,
+    "Max Drift SE(3) (m)": 1.0058,
+    "Avg Latency (ms)": 154.6
+  },
+  {
+    "Scenario": "Smoke-Obscured (74%)",
+    "Front-End": "SuperPoint + LightGlue",
+    "Mean Inliers": 382.7,
+    "Lost Frames": 4,
+    "SE(3) APE RMSE (m)": 0.9064,
+    "Sim(3) APE RMSE (m)": 0.096,
+    "Max Drift SE(3) (m)": 2.8055,
+    "Avg Latency (ms)": 126.8
+  },
+  {
+    "Scenario": "Battlefield Combined",
+    "Front-End": "SuperPoint + LightGlue",
+    "Mean Inliers": 44.9,
+    "Lost Frames": 59,
+    "SE(3) APE RMSE (m)": 1.1293,
+    "Sim(3) APE RMSE (m)": 0.1314,
+    "Max Drift SE(3) (m)": 2.8877,
+    "Avg Latency (ms)": 188.7
+  },
+  {
+    "Scenario": "ORB Baseline (Smoke)",
+    "Front-End": "ORB + BFMatcher",
+    "Mean Inliers": 61.6,
+    "Lost Frames": 56,
+    "SE(3) APE RMSE (m)": 0.8095,
+    "Sim(3) APE RMSE (m)": 0.1509,
+    "Max Drift SE(3) (m)": 1.5967,
+    "Avg Latency (ms)": 55.9
+  }
+]

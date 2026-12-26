@@ -1,0 +1,6 @@
+Scenario,Front-End,Mean Inliers,Lost Frames,SE(3) APE RMSE (m),Sim(3) APE RMSE (m),Max Drift SE(3) (m),Avg Latency (ms)
+Clean,SuperPoint + LightGlue,595.2,2,0.6055,0.1014,1.9283,83.1
+Low-Light (0.15x),SuperPoint + LightGlue,11.5,183,0.456,0.1828,1.0058,154.6
+Smoke-Obscured (74%),SuperPoint + LightGlue,382.7,4,0.9064,0.096,2.8055,126.8
+Battlefield Combined,SuperPoint + LightGlue,44.9,59,1.1293,0.1314,2.8877,188.7
+ORB Baseline (Smoke),ORB + BFMatcher,61.6,56,0.8095,0.1509,1.5967,55.9
