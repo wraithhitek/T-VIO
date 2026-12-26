@@ -1,0 +1,13 @@
+torch>=2.1.0
+torchvision>=0.16.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.11.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+plotly>=5.18.0
+PyYAML>=6.0
+tqdm>=4.66.0
+evo>=1.28.0
+gtsam>=4.2.0
+git+https://github.com/cvg/LightGlue.git

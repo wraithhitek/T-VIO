@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+euroc_mav/
+*.zip
+.DS_Store
+outputs/ground_truth.txt
+outputs/est_*.txt
